@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Servidor online de salas do jogo Onyx Surf (JSON sobre WebSocket)","engines":{"node":">=20"},"main":"server.js","name":"onyx-surf-server","private":true,"scripts":{"start":"node server.js","test":"node test-client.js"},"version":"1.0.0"}

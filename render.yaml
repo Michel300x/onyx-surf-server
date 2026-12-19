@@ -1,0 +1,15 @@
+# Render (plano gratuito) — Web Service Node.
+# O Render define a variável PORT sozinho; não fixe PORT aqui.
+services:
+  - type: web
+    name: onyx-surf-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "24"
